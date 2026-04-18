@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>User Registration Form</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 style="text-align: center;">Student Registration Form</h1>
+
+<div class="Main-form">
+<form >
+<label>Name:</label><br>
+<input type="text" name="name"><br><br>
+
+<label>Email:</label><br>
+<input type="email" name="email"><br><br>
+
+<label>Password:</label><br>
+<input type="password" name="password"><br><br>
+
+<label>Gender:</label><br>
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female<br><br>
+
+<label>Skills:</label><br>
+<input type="checkbox"> HTML
+<input type="checkbox"> CSS
+<input type="checkbox"> JavaScript<br><br>
+
+ 
+<label> Department:</label>
+    <select name="department" id="department">
+        <option value="">Select Department </option>
+        <option value="S&H">Science & Humanities</option>
+        <option value="CSE"> Computer Science & Engineering</option>
+        <option value="CSIT"> Computer Science & Information Technology</option>
+        <option value="aiml">Artificial Intelligence & Machine Learning</option>
+        <option value="civil">Civil Engineering</option>
+        <option value="mech">Mechanical Engineering</option>
+        <option value="ele">Electrical Engineering</option>
+        <option value="entc">Electronics & Telecommunication</option>
+    </select><br><br>
+
+<label>Select Year:</label>
+    <select name="year" id="year">
+    <option value="">Select Year</option>    
+    <option value="1st">First Year</option>
+    <option value="2nd">Second Year</option>
+    <option value="3rd">Third Year</option>
+    <option value="4th">Final Year</option>
+</select><br><br>
+
+<label>Roll Number:</label><br>
+<input type="text" name="roll"><br><br>
+
+<button class="button"> Submit</button>
+</form>
+</div>
+</body>
+</html>
